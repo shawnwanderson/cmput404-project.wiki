@@ -5,7 +5,7 @@ Milestones
 Python 2.7
 Django
 
-Adding issues to Github and organize them by labels.
+Adding issues to Github and organize them by labels. - DUN 
 
 Set up Heroku - DUN
 
