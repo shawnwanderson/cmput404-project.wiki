@@ -13,6 +13,8 @@ Meet with the team every Tuesday lab.
 
 Alain and Kyle go on a tangent about neural networks. 
 
+Purchased squanch.me
+
 
 
 
