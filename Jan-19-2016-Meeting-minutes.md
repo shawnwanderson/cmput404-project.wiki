@@ -11,6 +11,8 @@ Set up Heroku - DUN
 
 Meet with the team every Tuesday lab.
 
-Alain and Kykle go on a tangent about neural networks. 
+Alain and Kyle go on a tangent about neural networks. 
+
+
 
 
